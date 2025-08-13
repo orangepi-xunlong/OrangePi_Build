@@ -96,6 +96,6 @@ download_code()
 	fi
 
 	whiptail --title "Orange Pi Build System" --msgbox \
-		"`figlet Orange Pi` Succeed to download "${PLATFORM}" build system!        Path: "${PLAT_DIR}"" 15 50 0
+		"`figlet Orange Pi` Succeed to download "${PLATFORM}" build system!        Path: ${PLAT_DIR} " 15 50 0
 	clear	
 }
